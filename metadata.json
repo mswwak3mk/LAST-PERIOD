@@ -1,0 +1,6 @@
+{
+  "name": "آخر حصة – LAST PERIOD",
+  "description": "لعبة رعب وبقاء سعودية ثلاثية الأبعاد من منظور الشخص الأول داخل مدرسة متوسطة قديمة عام 1428 هـ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Amiri', Georgia, serif;
+    --font-sans: 'Cairo', system-ui, sans-serif;
+    --font-mono: 'IBM Plex Mono', monospace;
+    --school-chalk: #1f3b2c;
+    --school-plaster: #c7bca3;
+    --school-olive: #526456;
+    --school-amber: #d99a4e;
+    --school-rust: #8e2a23;
+    --school-ink: #0f1311;
+  }
+
+  html, body, #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    background-color: #0e100f;
+    color: #ece6d8;
+  }
+}
+
+.font-display-ar {
+  font-family: var(--font-display);
+}
+
+.font-mono-tab {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Scrollbar styling for modals (inventory, documents, settings) */
+.horror-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.horror-scroll::-webkit-scrollbar-track {
+  background: rgba(15, 19, 17, 0.7);
+}
+.horror-scroll::-webkit-scrollbar-thumb {
+  background: rgba(199, 188, 163, 0.35);
+  border-radius: 3px;
+}
+.horror-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(217, 154, 78, 0.65);
+}
+
+/* Subtle CRT scanline overlay ONLY inside the old computer puzzle screen */
+.crt-scanlines {
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.22) 0px,
+    rgba(0, 0, 0, 0.22) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+}
